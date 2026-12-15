@@ -11,4 +11,4 @@ Useful contributions include:
 
 Please do not submit reverse-engineered proprietary code, leaked prompts, private configuration, credentials, third-party confidential material or user data.
 
-For hardware reports, use the Hardware Compatibility Report issue template and remove sensitive identifiers before posting logs or screenshots.
+For hardware reports, use the [Hardware Compatibility Report](https://github.com/remixazkA/ariamir-showcase/issues/new?template=hardware-compatibility.yml) issue template and remove sensitive identifiers before posting logs or screenshots.
