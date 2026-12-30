@@ -10,6 +10,22 @@ All media must pass the checklist in [`../docs/public-disclosure-policy.md`](../
 
 Do not add raw desktop recordings, debug captures or screenshots containing private paths, prompts, credentials, personal data or unapproved partner material.
 
+## December 2026 captures
+
+[Desktop gallery](../docs/whats-new-2026-12.md) · [Server gallery](../docs/ariamir-server.md) · [Full resolution](screenshots/2026-12/)
+
+All examples use the Spanish interface and fictional data. Open an image in the galleries to inspect the full resolution.
+
+| Files | Origin |
+| --- | --- |
+| `desktop-first-model` | Windows first-launch interface with sample hardware readings. |
+| `desktop-chat`, `desktop-permissions`, `desktop-style` | Desktop development interface in an isolated browser. The projects, messages and model inventory are prepared examples. |
+| `desktop-project`, `desktop-source` | Desktop organization pilot connected to a local test server with a prelinked workspace and a live CPU model. |
+| `server-setup`, `server-overview`, `server-access` | The Windows pilot's web portal. Setup uses an empty administration code field. The organization, group and accounts are demonstration records. |
+| `server-budget`, `server-narrow` | A real model response to a fictitious text budget, shown in wide and narrow browser viewports. |
+
+These captures illustrate workflows. They do not measure throughput or prove deployment readiness.
+
 ## Product presentation image
 
 [Clean Ariamir portfolio image](ariamir-portfolio-clean.png) — a presentation visual derived from the public Nebrae website, with navigation, scroll prompts and audio controls removed using an AI image-editing tool. It is brand imagery, not a screenshot demonstrating application functionality.

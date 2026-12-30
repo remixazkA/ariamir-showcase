@@ -2,15 +2,32 @@
   <img src="media/ariamir-portfolio-clean.png" alt="Ariamir — Your world. Your way. — Nebrae Collective" width="1600">
 </h1>
 
-**Local-first AI for knowledge, useful work and extensible capabilities.**
+**Run a model on your computer, work with your project files and check the sources behind an answer.**
 
-Ariamir brings models, project knowledge, documents and supervised tools into one workspace. It is built for people who want to work with their own information, review consequential actions and choose the capabilities their work needs.
+Ariamir brings conversations, documents, project knowledge and supervised tools into one desktop workspace. You choose the model, decide which tools a project can use and review proposed actions. Teams can also explore a separate [Ariamir Server pilot](docs/ariamir-server.md) to share computing power or work together on a project.
 
-> **0.19 development line · Evaluation in progress · Real workload pilot in preparation**
->
-> Reviewed 2 November 2026. Ariamir is an unfinished product. Implemented features, technical validation and a stable public release are different states.
+**31 December 2026 · Desktop 0.19 in development · Windows server pilot**
 
-[nebrae.com](https://nebrae.com) · [Modernization plan](docs/modernization-plan.md) · [Roadmap to 1.0](docs/roadmap.md) · [Current status](docs/current-status.md) · [Capabilities](docs/capabilities.md) · [Hardware Lab](docs/hardware-lab.md) · [What's new](docs/whats-new-2026-11.md) · [Collaborate](partners/README.md)
+[December tour](docs/whats-new-2026-12.md) · [Ariamir Server](docs/ariamir-server.md) · [Current status](docs/current-status.md) · [Capabilities](docs/capabilities.md) · [Roadmap](docs/roadmap.md) · [Hardware Lab](docs/hardware-lab.md) · [Collaborate](partners/README.md) · [nebrae.com](https://nebrae.com)
+
+[![Ariamir Desktop showing a photography exhibition budget, an itemized table and a follow-up question about a contingency fund](media/screenshots/2026-12/desktop-chat.png)](docs/whats-new-2026-12.md)
+
+*Desktop in the Midnight theme. This example uses a fictional studio and a prepared conversation. The [December tour](docs/whats-new-2026-12.md) distinguishes interface examples from sessions with a running model.*
+
+## What changed in December
+
+| What you want to do | Where to start |
+| --- | --- |
+| **Choose a local model** | [First launch](docs/whats-new-2026-12.md#choose-a-model) shows the device, available memory, model variants and download size. You can skip the download. |
+| **Check an answer** | [Review sources](docs/whats-new-2026-12.md#review-sources) in the browser or open the exact document revision attached to a shared conversation. |
+| **Share a model** | [Inference mode](docs/ariamir-server.md#inference) lets a workstation use a model on a central computer while keeping a personal conversation history. |
+| **Work on a shared file** | [Organization mode](docs/ariamir-server.md#organization) adds project access, shared conversations and versioned text documents. |
+
+[![Ariamir Server showing the Fiscal project and the answer to a question about version two of a budget](media/screenshots/2026-12/server-budget.png)](docs/ariamir-server.md)
+
+*Ariamir Server pilot. A local CPU model answered from the second revision of a fictional budget. The interface asks the reader to verify the amount. [Follow the example](docs/ariamir-server.md#check-a-revision).*
+
+This repository documents development work. It contains no desktop or server installer. The [status page](docs/current-status.md) describes the scope of the trials and outstanding checks.
 
 ## What “0.19” means
 
@@ -82,48 +99,33 @@ Explore the [full capability catalog](docs/capabilities.md) and [public product 
 
 ## Inside Ariamir — the new interface
 
-**New on 18 November 2026:** orchestration by team (roles and templates), lanes per GPU with their own context, fine engine settings, a test view for two configurations, a "This computer" panel, permissions per project and a knowledge map. All are in validation on a development branch. See the [18 November update](docs/whats-new-2026-11.md#update--18-november-2026).
+### Personal workspace
 
-A design preview of the new interface, captured on 13 November 2026 from a navigable prototype with sample data. It is not an installed release, and the interface text is shown in Spanish. Project names, model names, GPUs and figures are examples.
+<p>
+  <a href="media/screenshots/2026-12/desktop-permissions.png"><img src="media/screenshots/2026-12/desktop-permissions.png" alt="Check the permissions for the active project" width="49%"></a>
+  <a href="media/screenshots/2026-12/desktop-style.png"><img src="media/screenshots/2026-12/desktop-style.png" alt="Choose reply length and tone for the conversation" width="49%"></a>
+</p>
 
-[![Design preview of the Ariamir workspace in Direct mode: projects and chats on the left, a conversation with a permission card in the middle, and the conversation panel with context in tokens and the steps taken on the right](media/screenshots/interface/01-conversation-direct-steps-permission.png)](docs/interface-tour.md)
+*Two controls in the same example conversation. Project permissions determine when Ariamir asks for approval. Reply preferences change how it presents the answer.*
 
-*The workspace: sidebar, conversation and conversation panel. When Ariamir needs permission to run a command, a card explains what it wants and offers four choices.*
+### Shared projects in Desktop
+
+<p>
+  <a href="media/screenshots/2026-12/desktop-project.png"><img src="media/screenshots/2026-12/desktop-project.png" alt="A fictional studio's installation schedule open in the shared project" width="49%"></a>
+  <a href="media/screenshots/2026-12/desktop-source.png"><img src="media/screenshots/2026-12/desktop-source.png" alt="The answer about the city and time with a link to the source version" width="49%"></a>
+</p>
+
+*Where and when does the crew start? In the Desktop organization pilot a CPU model read the example schedule and answered Lugo, 09:00. [Inspect the source and answer](docs/whats-new-2026-12.md#open-a-shared-project).*
 
 ### Agent Fabric
 
-[![Design preview of a conversation in Fabric mode: the answer in the middle and, on the right, the orchestration split into four numbered parts, each with its state, difficulty and the role that runs it](media/screenshots/interface/03-conversation-fabric-roles.png)](media/screenshots/interface/03-conversation-fabric-roles.png)
-
-*In Fabric, a fixed group of roles shares the work. The conversation panel shows the orchestration as numbered parts: what each one does, its state, its difficulty and the role that runs it, including a part that moved up to a stronger role. A live line under the answer counts the roles working, queued and done.*
+Fabric divides tasks among roles such as programmer, reviewer and researcher. The [November design archive](docs/interface-tour.md#fabric) shows the role editor. The [terminal agent proposal](docs/whats-new-2026-12.md#terminal-agents) explores how an external assistant could take part with project-specific permission.
 
 ### Modular and configurable
 
-[![Design preview of the Edit orchestration window: memory per GPU and system memory split into models, role lanes, Direct lanes and other programs, and a table of five roles with their model, where each runs, lanes and the hardest task each receives, with Add role and Apply changes](media/screenshots/interface/04-fabric-orchestration.png)](media/screenshots/interface/04-fabric-orchestration.png)
+Choose a model and device in [first launch](docs/whats-new-2026-12.md#choose-a-model), then configure the [tools and modules](docs/capabilities.md) your project needs. For teams, the [server pilot](docs/ariamir-server.md) has separate settings for published model profiles and project access.
 
-*The orchestration is edited in one window: each role has its model, where it runs, its lanes and the hardest task it receives, and the memory of every GPU and of the system is shown before anything changes. Roles can be added, and nothing is applied until you confirm.*
-
-<p align="center">
-  <a href="media/screenshots/interface-preview/fabric-role-editor.png"><img src="media/screenshots/interface-preview/fabric-role-editor.png" alt="Design preview: the editor of one role: what it does, what it uses, the difficulty of task it receives with a memory estimate for its model, and the lanes it sits in" width="420"></a>
-</p>
-
-*Each role describes its responsibility and its model: automatic, or fixed to an installed model, with the memory that model and every extra lane take.*
-
-### More of the new interface
-
-<p align="center">
-  <a href="docs/interface-tour.md"><img src="media/screenshots/interface/10-knowledge-map.png" alt="Design preview: The Knowledge map: clusters of notes joined by relations" width="49%"></a>
-  <a href="docs/interface-tour.md"><img src="media/screenshots/interface/12-pending.png" alt="Design preview: Pending: permission requests and proposals waiting for a decision" width="49%"></a>
-</p>
-<p align="center">
-  <a href="docs/interface-tour.md"><img src="media/screenshots/interface/13-models.png" alt="Design preview: Models: meters per GPU, system memory and disk, and the model list" width="49%"></a>
-  <a href="docs/interface-tour.md"><img src="media/screenshots/interface/17-office-assistant.png" alt="Design preview: Settings: the office assistant sources, retention and learned suggestions" width="49%"></a>
-</p>
-<p align="center">
-  <a href="docs/interface-tour.md"><img src="media/screenshots/interface/19-document-compare.png" alt="Design preview: A document beside the conversation, comparing two versions in green and red" width="49%"></a>
-  <a href="docs/interface-tour.md"><img src="media/screenshots/interface/22-theme-ember.png" alt="Design preview: The start screen in the dark Ember theme" width="49%"></a>
-</p>
-
-*Design preview with sample data; not a release and not a validation result.* [Take the full tour: 24 full-window captures and 33 close-ups, zone by zone](docs/interface-tour.md), or read the shorter [What's new — November 2026](docs/whats-new-2026-11.md).
+[Full December gallery](docs/whats-new-2026-12.md) · [November prototype gallery](docs/interface-tour.md) · [Earlier updates](docs/whats-new-2026-11.md)
 
 ## AAOS — a virtual office for training and evaluation
 
@@ -137,7 +139,7 @@ AAOS is a simulated company with 154 synthetic people, used as a training and ev
 
 Besides its automated tests, Ariamir's code is reviewed by **SuperMoE**, our multi-model review panel (a research tool, in development). Several open-weight models answer the same question about the code blind, every quote they cite is checked against the real files, and the panel itself is measured on whether it finds real defects.
 
-In its latest battery (19 November 2026: 28 rounds with one line changed on purpose and 8 untouched controls), a single reviewer found 20 of the 28 planted defects with no false alarms, and three voices that vote found 24, with one false alarm and one dubious, at 71 GPU-seconds per round against 56. Method, data and limits are in the [SuperMoE showcase](https://github.com/remixazkA/supermoe-showcase).
+In a 19 November 2026 evaluation with 28 planted defects and eight untouched controls, a single reviewer found 20 defects with no false alarms. Three reviewers voting together found 24, with one false alarm and one disputed finding. The group used 71 GPU-seconds per round compared with 56 for a single reviewer. The [SuperMoE showcase](https://github.com/remixazkA/supermoe-showcase) describes the method, data and limits.
 
 ## The Nebrae Collective website
 
@@ -191,6 +193,6 @@ We are developing evaluation methods for programming tasks and simulated office 
 - See [contribution guidance](CONTRIBUTING.md) for documentation and compatibility feedback.
 - Explore [hardware evaluation and validation partnerships](partners/README.md).
 
-Enterprise deployment and Android support remain exploratory; existing module access controls do not imply a finished Enterprise edition. Public release readiness, new demonstration evidence and repeatable benchmarks are still work ahead.
+We tested the [Windows server pilot](docs/ariamir-server.md) in the lab. Wider enterprise deployment and Android support remain exploratory. Public release readiness and repeatable performance measurements still require work.
 
 The showcase is not an open-source release of Ariamir. See the [license](LICENSE).

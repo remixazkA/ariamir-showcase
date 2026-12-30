@@ -11,6 +11,7 @@ This page describes Ariamir through user-facing capabilities. It deliberately om
 | Capabilities and modules | Focused tools with their own supported views, data and lifecycle. |
 | Supervised operations | Review, authorization and observable outcomes for supported actions. |
 | Optional connections | Configured services, remote models and compatible MCP clients. |
+| [Ariamir Server pilot](ariamir-server.md) | Access an administrator-published model or open a shared project with its own conversations, documents and permissions. |
 
 ## An illustrative user journey
 

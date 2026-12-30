@@ -2,6 +2,8 @@
 
 *Captured 13 November 2026.*
 
+Looking for the latest screenshots? See [Desktop in December](whats-new-2026-12.md) and [the Ariamir Server pilot](ariamir-server.md). The original prototype tour is preserved below.
+
 > **Design preview.** Every image on this page comes from a navigable prototype of the new Ariamir interface running on sample data. It is not an installed release. Project names, conversations, model names, GPU names, memory figures, times and prices are examples. The interface text is shown in Spanish, as captured. Nothing here is a benchmark result, a guaranteed capacity or a statement that a feature has completed validation. See the [dated status](current-status.md), the [roadmap](roadmap.md) and the [disclosure policy](public-disclosure-policy.md).
 
 The tour goes through the interface zone by zone. Each zone opens with a full-window capture and continues with close-ups of its details. For a shorter summary of what changed, see [What's new — November 2026](whats-new-2026-11.md).

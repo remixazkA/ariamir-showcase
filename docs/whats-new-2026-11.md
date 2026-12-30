@@ -1,5 +1,7 @@
 # What's new — November 2026
 
+[Continue to the December update](whats-new-2026-12.md) · [Ariamir Server pilot](ariamir-server.md)
+
 ## Update — 18 November 2026
 
 *Reviewed 18 November 2026.*

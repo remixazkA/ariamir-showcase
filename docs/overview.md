@@ -6,6 +6,8 @@ Ariamir connects project information, models, documents and supervised tools. It
 
 ## Where the product is today
 
+The [December tour](whats-new-2026-12.md) follows a personal project from local model selection to a conversation. A separate [Windows server pilot](ariamir-server.md) lets a team share model access and, in organization mode, work with the same versioned text documents from authorized sessions.
+
 The development line is **0.19**. Business modules add focused workspace views, project data, controlled access and lifecycle support. A broader program is modernizing capabilities, introducing Python where useful and preparing future platform support. The representative integration has been completed and accepted; a real workload pilot is in preparation before wider adoption.
 
 The [public modernization plan](modernization-plan.md) explains the purpose and scope. The roadmap then progresses through a portable foundation, selected macOS/Linux builds, public beta and 1.0, each with its own completion criteria.

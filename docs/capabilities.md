@@ -2,7 +2,7 @@
 
 > **Ariamir is unfinished and in active development.** Many functions need intensive QA, end-to-end validation and polish. This catalog describes development scope and user-facing behaviour; it does not certify stability, security, performance or production readiness.
 
-**0.19 development line · Reviewed 5 October 2026 · Status updated 16 October 2026.** The systems below have functionality in development builds unless marked as exploration or future work. Availability depends on the build, configuration and workflow. The [modernization plan](modernization-plan.md) explains how they are intended to evolve; [current status](current-status.md) distinguishes implementation from completed acceptance.
+**0.19 development line · Updated 31 December 2026.** Availability depends on the build, configuration and workflow. See [December screenshots](whats-new-2026-12.md), the [modernization plan](modernization-plan.md) and [current status](current-status.md) for scope and remaining checks.
 
 ## Business modules and the 0.19 transformation
 
@@ -26,11 +26,13 @@ Observations require consent with scope, purpose and validity. Revoking consent 
 
 Fabric coordinates tasks across models, workers and tools. Workers handle bounded responsibilities within broader workflows, while task tracking makes progress and interruptions visible. Development continues on coordination, recovery, concurrency and behaviour across system boundaries.
 
-The development interface supports modular configuration: describing a responsibility, selecting capability areas, choosing automatic or manual model selection and adjusting worker instances. These controls describe configuration choices, not guaranteed performance or complete coverage of every combination. See the [Fabric WIP screenshots](../README.md#inside-ariamir--work-in-progress).
+In the development interface, people can describe a responsibility, choose capabilities and select a model automatically or manually. The [Fabric design archive](interface-tour.md#fabric) illustrates the controls. The [terminal agent proposal](whats-new-2026-12.md#terminal-agents) explores assigning an external CLI to a role. That connection still requires implementation and validation.
 
 Private routing criteria, worker prompts and orchestration implementation are outside this showcase.
 
 ## Local models and hardware-aware execution
+
+The [Windows first-launch assistant](whats-new-2026-12.md#choose-a-model) offers a device, model and quantization before downloading. The trial installer includes llama.cpp and offers additional engines separately. The user can also skip this step.
 
 Ariamir works with local model backends and different model sizes. Model management covers available models, loading and unloading, context limits and observation of CPU, GPU and memory resources. Workload suitability depends on the actual model, backend and machine; estimates and measurements must remain distinct.
 
@@ -81,6 +83,8 @@ Tool Lab manages optional tool capabilities and their dependencies. Module work 
 The module ecosystem is still being integrated and tested. A catalog entry does not mean a package is installed, enabled, independently verified or compatible with every environment. Private manifests, dependency environments and implementation code are not published here.
 
 ## Browser and desktop tools
+
+The Windows [research panel](whats-new-2026-12.md#review-sources) lets a reader inspect a search in progress and reopen the two most recent page readings from the current conversation. Access to an external site may still require human verification.
 
 Ariamir implements observation and supervised interaction for supported browser and Windows desktop environments, including page or application state, reviewable file transfers and action evidence. Existing acceptance evidence is limited to specific environments; broader display configurations, dialogs and protected system surfaces need separate validation.
 
@@ -136,9 +140,9 @@ FPGA and other accelerator work is exploratory and includes partner-validation o
 
 ## Enterprise environment
 
-**Research / architecture exploration.** Ariamir is exploring a specialized environment for business and professional use, including controlled deployments, organizational security, permission governance, auditability, infrastructure integration, multi-user workflows and scalable heterogeneous compute.
+**Windows pilot.** [Ariamir Server](ariamir-server.md) supports sharing model profiles in inference mode. Organization mode adds project permissions for people and groups, shared chats, versioned text files and selected project memory. A participant can reopen a source revision from the conversation. The current review covers isolated sessions on one machine.
 
-The 0.19 module platform already includes controlled access for named users in supported module workflows. That implemented scope is narrower than these exploration goals: it does not establish a finished Enterprise edition, certified compliance or validated organizational scalability.
+The 0.19 module platform also includes controlled access for named users in supported module workflows. Wider deployments, organizational scalability and formal compliance certification remain outside the scope of these trials.
 
 ## Android portability
 

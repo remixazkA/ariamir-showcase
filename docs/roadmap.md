@@ -1,6 +1,6 @@
 # Roadmap to a stable Ariamir workspace
 
-**Reviewed 16 October 2026 · Current development line: 0.19**
+**Updated 31 December 2026 · Current desktop development line 0.19**
 
 Ariamir's next stages connect modernization, product integration and platform expansion. The goal is an extensible workspace that people can install, use, update and recover without losing project continuity or control over actions.
 
@@ -80,6 +80,8 @@ Stability must be supported by published criteria: session reliability, verified
 | Documentation and support | Current release notes, compatibility information and recovery guidance that matches the shipped build. |
 
 ## Separate exploration tracks
+
+The [Windows server pilot](ariamir-server.md) now demonstrates shared inference and text projects using separate sessions on one computer. Server work has its own test scope. The [terminal agent proposal](whats-new-2026-12.md#terminal-agents) has no assigned release date.
 
 Broader enterprise administration, Android, distributed execution across machines, experimental FPGA/accelerator work and formal certifications remain separate directions. They do not block the first stable release unless the scope is explicitly changed. Existing module access controls should not be read as completion of enterprise administration.
 
